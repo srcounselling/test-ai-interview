@@ -54,6 +54,12 @@ interface AgentProps {
   feedbackId?: string;
   type: "generate" | "interview";
   questions?: string[];
+  interview?: {
+    role: string;
+    level: string;
+    techstack: string[];
+    type: string;
+  };
 }
 
 interface RouteParams {
@@ -96,4 +102,9 @@ interface InterviewFormProps {
 
 interface TechIconProps {
   techStack: string[];
+}
+
+interface Window {
+  SpeechRecognition: any;
+  webkitSpeechRecognition: any;
 }

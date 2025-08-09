@@ -54,6 +54,12 @@ const InterviewDetails = async ({ params }: RouteParams) => {
         type="interview"
         questions={interview.questions}
         feedbackId={feedback?.id}
+        interview={{
+          role: interview.role,
+          level: interview.level,
+          techstack: interview.techstack,
+          type: interview.type,
+        }}
       />
     </>
   );
